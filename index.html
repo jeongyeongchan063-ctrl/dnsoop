@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- ① 카카오톡·인스타에 주소를 보냈을 때 나오는 미리보기 문구 -->
+<title>대나무숲 스토어</title>
+<meta property="og:title" content="대나무숲 스토어">
+<meta property="og:description" content="영상에 나온 제품, 여기서 바로 찾으세요">
+<!-- 미리보기 사진은 https:// 로 시작하는 전체 주소로 적어야 합니다. 페이지 주소가 바뀌면 여기도 바꾸세요. -->
+<meta property="og:image" content="https://jeongyeongchan063-ctrl.github.io/dnsoop/images/logo.jpg">
+<!-- 개발 중이라 네이버·구글 검색에 나오지 않게 막아 둠. 정식으로 열 때 아래 한 줄을 지우세요. -->
+<meta name="robots" content="noindex">
+
+<!-- ② 상점 정보: 콜론(:) 뒤의 글자만 바꾸세요. 비워 두면 화면에 나오지 않습니다. -->
+<script type="text/plain" id="settings">
+상점 이름: 대나무숲 스토어
+소개: 영상에 나온 제품, 어디서 사는지 알려드려요
+프로필 사진: images/logo.jpg
+유튜브: https://www.youtube.com/@%EB%8C%80%EB%82%98%EB%AC%B4%EC%88%B2%EC%8A%A4%ED%86%A0%EC%96%B4
+인스타그램:
+문의:
+광고 문구:
+안내 문구: 영상에 나온 제품을 찾아보세요 (최신 상품이 맨 위)
+검색창: 보이기
+베스트 상품: 11, 12, 9, 8, 7, 6, 5, 4
+대표색: #02340e
+</script>
+<!-- 쿠팡 파트너스처럼 수수료를 받는 링크를 넣는다면 '광고 문구'를 꼭 적으세요.
+     예) [광고] 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+     검색창이 필요 없으면 '보이기'를 '숨기기'로 바꾸세요.
+     '베스트 상품'은 PC 화면 양옆에 전시할 상품 번호입니다. 8개까지, 잘 나가는 순서로 적으세요.
+     휴대폰에서는 목록의 해당 상품에 BEST 표시가 붙습니다.
+     앞에 적은 상품일수록 메인 가까이, 위쪽에 놓입니다. 비워 두면 최신 상품이 BEST 표시 없이 나옵니다. -->
+
+<!-- ③ 상품 목록: 한 줄이 상품 하나입니다. 순서는 상관없고, 번호가 큰 상품이 맨 위에 나옵니다.
+     번호는 화면에 보이지 않고, 순서를 정하고 '베스트 상품'을 고를 때만 씁니다.
+     번호 | 상품 이름 | 판매 링크 | 사진 | 가격(없어도 됨)
+     엑셀에서 같은 순서로 적은 칸을 복사해 그대로 붙여넣어도 됩니다.
+     사진은 images 폴더에 넣고 images/011.jpg 처럼 적으세요. -->
+<script type="text/plain" id="products">
+12 | 무릎 워머 | https://smartstore.naver.com/dnsoop/products/13944830642 | images/012.jpg | 3,540원
+11 | 스마트폰 터치 장갑 | https://smartstore.naver.com/dnsoop/products/13944830467 | images/011.jpg | 4,220원
+9 | 28cm 코팅 프라이팬 | https://example.com/9 | 예시그림-프라이팬 | 15,900원
+8 | 탁상용 미니 가습기 | https://example.com/8 | 예시그림-가습기 | 12,900원
+7 | 메모리폼 목베개 | https://example.com/7 | 예시그림-목베개 | 9,900원
+6 | 접이식 장바구니 | https://example.com/6 | 예시그림-장바구니 | 5,900원
+5 | 소이 캔들 | https://example.com/5 | 예시그림-캔들 | 8,900원
+4 | 튼튼한 장우산 | https://example.com/4 | 예시그림-우산 | 11,900원
+3 | 두툼한 겨울 양말 | https://example.com/3 | 예시그림-양말 | 3,900원
+2 | 도자기 머그컵 | https://example.com/2 | 예시그림-머그컵 | 7,900원
+1 | 빨대 텀블러 | https://example.com/1 | 예시그림-텀블러 | 6,900원
+</script>
+
+<!-- ───────── 여기부터는 바꾸지 않아도 됩니다 ───────── -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--brand:#ffd400;--on-brand:#141414;--ink:#17171a;--soft:#5d5d66;--page:#f1f1f3}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 "IBM Plex Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+button,input{font:inherit;color:inherit}
+p{margin:0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+
+#page{position:relative;max-width:440px;margin:0 auto;background:var(--page);padding:max(40px,env(safe-area-inset-top)) 16px max(64px,env(safe-area-inset-bottom));text-align:center}
+#share{position:absolute;top:max(16px,env(safe-area-inset-top));right:16px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;display:grid;place-items:center;cursor:pointer}
+#avatar{width:88px;height:88px;margin:0 auto;border-radius:50%;overflow:hidden;background:var(--brand);color:var(--on-brand);display:grid;place-items:center;font-family:"Black Han Sans","Malgun Gothic",sans-serif;line-height:1.1;word-break:break-all}
+#avatar span{padding:0 9px}
+#avatar:has(img){width:120px;height:120px;background:none}
+#avatar img{width:100%;height:100%;object-fit:cover}
+h1{margin:16px 0 4px;font-size:24px;line-height:1.35;font-weight:700}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+nav a{min-height:44px;display:flex;align-items:center;padding:0 16px;border:1px solid #dcdce1;border-radius:12px;background:#fafafb;font-size:15px;font-weight:600}
+#info{margin-top:32px;font-size:15px;font-weight:500}
+#info p+p{margin-top:4px}
+#note{color:var(--soft);font-weight:400;font-size:14px}
+#find{position:relative;margin-top:16px}
+#find svg{position:absolute;left:16px;top:14px;pointer-events:none}
+#q{width:100%;height:50px;padding:0 16px 0 46px;border:1px solid #c9c9d0;border-radius:12px;background:#fff;appearance:none}
+#q::placeholder{color:#6a6a73;opacity:1}
+
+/* 제품이 위에서 아래로 한 줄씩 이어지는 목록 */
+#list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:16px}
+.row{position:relative;display:grid;grid-template-columns:60px minmax(0,1fr);gap:12px;align-items:center;min-height:76px;padding:8px 16px 8px 8px;border-radius:12px;background:#fff;transition:transform .15s,box-shadow .15s}
+.row em{position:absolute;z-index:1;top:-7px;left:-4px;padding:2px 8px 1px;border-radius:6px;background:var(--brand);color:var(--on-brand);font:400 13px/1.35 "Black Han Sans","Malgun Gothic",sans-serif;letter-spacing:.03em}
+.row p{font-weight:500;line-height:1.4}
+.price{white-space:nowrap}
+.price i{font-style:normal}
+.price.nl{display:block}
+.price.nl i{display:none}
+.row small{display:block;font-size:13px;font-weight:400;color:var(--soft)}
+.pic{position:relative;aspect-ratio:1;border-radius:8px;overflow:hidden;background:var(--brand);color:var(--on-brand)}
+.pic i{position:absolute;inset:0;display:grid;place-items:center;font:400 14px/1.3 "Black Han Sans","Malgun Gothic",sans-serif}
+.pic img,.pic svg{position:relative;width:100%;height:100%;object-fit:cover}
+.off .pic{opacity:.55}
+a.row:active{transform:scale(.98)}
+@media(hover:hover){a.row:hover{box-shadow:0 4px 16px rgba(23,23,26,.14)}}
+@media(prefers-reduced-motion:no-preference){
+  .drop li{animation:drop .45s cubic-bezier(.2,.8,.3,1) both;animation-delay:calc(var(--i)*60ms)}
+  @keyframes drop{from{opacity:0;transform:translateY(-36px)}}
+}
+
+#none{margin-top:20px;padding:28px 20px;border-radius:12px;background:#fff}
+#none button{min-height:44px;margin-top:14px;padding:0 20px;border:0;border-radius:12px;background:var(--ink);color:#fff;font-weight:600;cursor:pointer}
+#toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);padding:12px 18px;border-radius:12px;background:var(--ink);color:#fff;font-weight:500;z-index:5}
+
+/* PC 양옆: 메인 뒤에 깔린 베스트 상품 카드 (한쪽에 4장) */
+#side{display:none}
+@media(min-width:960px){
+  #page{z-index:10;box-shadow:0 0 12px rgba(0,0,0,.3),0 0 70px 6px rgba(0,0,0,.55)}
+  .row em{display:none}
+  #side{display:block;--room:calc(50vw - 228px);--w:min(420px,calc(var(--room)/2 + 14px),36vh);--ph:min(calc(var(--w)*1.15),calc(45vh - 110px))}
+  #side.n4{--w:min(420px,var(--room),42vh)}
+  #side.n2{--w:min(440px,var(--room),62vh);--ph:calc(var(--w) - 16px)}
+  .big{--gap:192px;--y:-12px;--out:-1;position:fixed;right:calc(50% + var(--gap));width:var(--w);padding:8px;border-radius:18px;background:#fff;text-align:center;transform:translateY(var(--y)) rotate(calc(var(--deg)*var(--out)*-1));box-shadow:0 12px 34px rgba(0,0,0,.42);transition:transform .25s}
+  .big.r{--out:1;right:auto;left:calc(50% + var(--gap))}
+  .big .pic{height:var(--ph);aspect-ratio:auto;border-radius:12px}
+  .big .pic i{font-size:calc(var(--w)*.1)}
+  .big .txt{padding:10px 32px 8px 4px}
+  .big.r .txt{padding:10px 4px 8px 32px}
+  .big .txt p{font-size:clamp(14px,calc(var(--w)*.05),17px);font-weight:600;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .big .txt strong{display:block;margin-top:1px;font:400 calc(var(--w)*.155)/1.15 "Black Han Sans","Malgun Gothic",sans-serif;white-space:nowrap;color:var(--price,var(--ink))}
+  .big em{position:absolute;left:8px;bottom:8px;padding:3px 10px 2px;border-radius:7px;background:var(--brand);color:var(--on-brand);font:400 clamp(14px,calc(var(--w)*.06),19px)/1.3 "Black Han Sans","Malgun Gothic",sans-serif;letter-spacing:.03em}
+  .big.r em{left:auto;right:8px}
+  /* 자리: p0 안쪽 위, p1 안쪽 아래, p2 바깥 위, p3 바깥 아래 */
+  .p0,.p2{bottom:calc(50% - 10px)}
+  .p1,.p3{top:calc(50% - 10px)}
+  .p0{z-index:5;--deg:-3deg}
+  .p1{z-index:4;--deg:2deg}
+  .p2{z-index:3;--deg:-5deg}
+  .p3{z-index:2;--deg:4deg}
+  .p2,.p3{--gap:calc(192px + var(--w) - 24px);--y:16px;filter:brightness(.94)}
+  .n2 .p0{top:50%;bottom:auto;--y:-50%;--deg:-4deg}
+  a.big:hover{z-index:6;filter:none;transform:translate(calc(var(--out)*10px),var(--y)) rotate(0) scale(1.05)}
+}
+@media(min-width:960px) and (max-width:1099px){
+  .p2,.p3{display:none}
+  #side.n8{--w:min(420px,var(--room),42vh)}
+}
+@media(min-width:960px) and (prefers-reduced-motion:no-preference){
+  .deal .big{animation:deal .6s cubic-bezier(.2,.8,.3,1) both;animation-delay:calc(var(--i)*60ms)}
+  @keyframes deal{from{transform:translate(calc(var(--out)*-1*var(--gap)),var(--y)) rotate(0)}}
+}
+
+@media(min-width:560px){
+  body{background:#55555d;padding:32px 0}
+  #page{border-radius:32px;min-height:calc(100vh - 64px)}
+}
+</style>
+</head>
+<body>
+
+<!-- 예시 그림: 실제 사진을 모두 넣은 뒤에는 이 묶음을 지워도 됩니다 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="예시그림-무드등" viewBox="0 0 200 200">
+    <path d="M40 104H160L190 200H10Z" fill="#fff3b8" opacity=".55"/>
+    <path d="M64 178H176L160 188H72Z" fill="#17324d" opacity=".35"/>
+    <path d="M89 98H111V168H89Z" fill="#f6efe2"/><path d="M102 98H111V168H102Z" fill="#d9cdb6"/>
+    <rect x="66" y="164" width="68" height="16" rx="8" fill="#f6efe2"/><path d="M104 164H126A8 8 0 0 1 126 180H104Z" fill="#d9cdb6"/>
+    <path d="M38 104C38 58 66 30 100 30S162 58 162 104Q100 116 38 104Z" fill="#ff8a3c"/>
+    <path d="M116 32C146 42 162 68 162 104Q144 108 124 109C136 82 134 54 116 32Z" fill="#e66a1f"/>
+    <path d="M56 86C59 66 70 52 84 46" fill="none" stroke="#ffd2ad" stroke-width="7" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="예시그림-프라이팬" viewBox="0 0 200 200">
+    <path d="M42 150A60 60 0 0 0 146 128L198 176L186 190L134 152A62 62 0 0 1 42 150Z" fill="#8e2f1c" opacity=".35"/>
+    <path d="M118 112L132 98L194 156Q198 162 192 168T180 170Z" fill="#2c2c30"/><path d="M125 118L180 170Q188 172 192 168L128 108Z" fill="#17171a"/>
+    <circle cx="84" cy="92" r="62" fill="#2c2c30"/><circle cx="84" cy="92" r="51" fill="#45454c"/>
+    <path d="M84 41A51 51 0 0 1 84 143A60 60 0 0 0 84 41Z" fill="#393940"/>
+    <path d="M56 78C60 58 86 60 96 66S122 74 116 94S98 124 80 118S46 106 56 78Z" fill="#fffdf6"/>
+    <circle cx="85" cy="90" r="16" fill="#ffb400"/><path d="M75 86A11 11 0 0 1 84 79" fill="none" stroke="#fff0bd" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="예시그림-가습기" viewBox="0 0 200 200">
+    <path d="M70 178H188L170 190H78Z" fill="#0f4c5c" opacity=".3"/>
+    <path d="M100 78C84 62 116 52 100 34S112 10 104 2M120 74C110 62 134 54 124 38" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".85"/>
+    <path d="M56 112C56 92 74 82 100 82S144 92 144 112V164Q144 180 128 180H72Q56 180 56 164Z" fill="#fff"/>
+    <path d="M118 84C134 88 144 97 144 112V164Q144 180 128 180H108C120 150 124 116 118 84Z" fill="#dbe4e6"/>
+    <path d="M56 132H144V164Q144 180 128 180H72Q56 180 56 164Z" fill="#2aa7a1"/><path d="M121 132H144V164Q144 180 128 180H108Q118 156 121 132Z" fill="#1d8781"/>
+    <ellipse cx="100" cy="86" rx="17" ry="4" fill="#7f979b"/><circle cx="90" cy="156" r="7" fill="#fff"/>
+  </symbol>
+  <symbol id="예시그림-목베개" viewBox="0 0 200 200">
+    <path d="M60 160Q110 196 172 150L190 164Q130 206 72 182Z" fill="#7a5b00" opacity=".25"/>
+    <path d="M62 64C30 168 170 168 138 64" fill="none" stroke="#2456c7" stroke-width="46" stroke-linecap="round"/>
+    <path d="M150 62C176 160 72 176 50 122" fill="none" stroke="#1a429e" stroke-width="16" stroke-linecap="round"/>
+    <path d="M52 62C46 82 45 96 49 108" fill="none" stroke="#8fb0ff" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="66" cy="70" r="4" fill="#fff"/><circle cx="134" cy="70" r="4" fill="#fff"/>
+  </symbol>
+  <symbol id="예시그림-장바구니" viewBox="0 0 200 200">
+    <path d="M52 180H196L176 192H60Z" fill="#7a2036" opacity=".3"/>
+    <path d="M72 84C70 14 130 14 128 84" fill="none" stroke="#0b5d3b" stroke-width="10"/>
+    <path d="M46 78H154L162 174Q162 182 154 182H46Q38 182 38 174Z" fill="#12804f"/>
+    <path d="M124 78H154L162 174Q162 182 154 182H122Q130 128 124 78Z" fill="#0d6840"/>
+    <path d="M43 114H157L159 138H41Z" fill="#fff"/><path d="M127 114H157L159 138H127Z" fill="#dfe8e2"/>
+    <path d="M66 78V96M134 78V96" stroke="#0b5d3b" stroke-width="10" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="예시그림-텀블러" viewBox="0 0 200 200">
+    <path d="M84 180H184L166 191H92Z" fill="#22406b" opacity=".3"/>
+    <path d="M106 50L118 8" stroke="#d9201a" stroke-width="8" stroke-linecap="round"/>
+    <path d="M64 60H136L126 172Q125 182 116 182H84Q75 182 74 172Z" fill="#f7f4ec"/>
+    <path d="M114 60H136L126 172Q125 182 116 182H104Q114 124 114 60Z" fill="#d8d2c2"/>
+    <path d="M67 96H133L129 138H71Z" fill="#d9201a"/><path d="M113 96H133L129 138H109Z" fill="#b01510"/>
+    <rect x="57" y="46" width="86" height="17" rx="6" fill="#26262a"/><path d="M80 72L83 90" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="예시그림-캔들" viewBox="0 0 200 200">
+    <path d="M70 178H188L170 190H78Z" fill="#12332c" opacity=".35"/>
+    <path d="M100 18C118 40 116 58 100 60S82 42 100 18Z" fill="#ffb400"/><path d="M100 36C108 46 107 55 100 56S92 47 100 36Z" fill="#fff3b8"/>
+    <path d="M100 58V82" stroke="#26262a" stroke-width="5"/>
+    <rect x="50" y="78" width="100" height="104" rx="12" fill="#f8ecd6"/><path d="M120 78H138Q150 78 150 90V170Q150 182 138 182H116Q126 130 120 78Z" fill="#dfcfae"/>
+    <rect x="66" y="110" width="56" height="44" rx="4" fill="#d9201a"/><path d="M76 126H112M76 139H100" stroke="#fff" stroke-width="6"/>
+  </symbol>
+  <symbol id="예시그림-우산" viewBox="0 0 200 200">
+    <path d="M100 100V158Q100 178 118 178T136 160" fill="none" stroke="#26262a" stroke-width="10" stroke-linecap="round"/>
+    <path d="M100 16V34" stroke="#26262a" stroke-width="8" stroke-linecap="round"/>
+    <path d="M18 108A82 82 0 0 1 182 108Q164 92 144 108Q122 92 100 108Q78 92 56 108Q36 92 18 108Z" fill="#1c6dd0"/>
+    <path d="M100 26A82 82 0 0 1 182 108Q164 92 144 108Q142 58 100 26Z" fill="#134f9c"/><path d="M100 26Q58 58 56 108Q78 92 100 108Z" fill="#4f95e8"/>
+  </symbol>
+  <symbol id="예시그림-양말" viewBox="0 0 200 200">
+    <path d="M96 172H186L170 186H104Z" fill="#1d5133" opacity=".3"/>
+    <path d="M58 22H118V104L156 134Q176 152 160 170T122 176L70 142Q58 134 58 120Z" fill="#fff"/>
+    <path d="M100 22H118V104L156 134Q176 152 160 170T130 178Q150 160 136 146L100 116Z" fill="#dce3dd"/>
+    <path d="M58 40H118V54H58ZM58 66H118V80H58Z" fill="#d9201a"/><path d="M126 176Q128 146 156 134Q176 152 160 170T126 176Z" fill="#d9201a"/>
+  </symbol>
+  <symbol id="예시그림-머그컵" viewBox="0 0 200 200">
+    <path d="M60 174H184L166 187H70Z" fill="#7d2a22" opacity=".3"/>
+    <path d="M134 88H152Q174 88 174 112T152 138H134" fill="none" stroke="#dcd6c8" stroke-width="14"/>
+    <path d="M38 62H142V156Q142 178 120 178H60Q38 178 38 156Z" fill="#fffaf0"/><path d="M112 62H142V156Q142 178 120 178H94Q118 140 112 62Z" fill="#dcd6c8"/>
+    <ellipse cx="90" cy="62" rx="52" ry="13" fill="#fffaf0"/><ellipse cx="90" cy="63" rx="43" ry="9" fill="#5a3420"/>
+    <circle cx="78" cy="122" r="16" fill="#ffb400"/>
+  </symbol>
+</svg>
+
+<main id="page">
+  <button id="share" type="button" aria-label="이 페이지 공유하기">
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v8h14v-8"/></svg>
+  </button>
+  <div id="avatar" aria-hidden="true"></div>
+  <h1 id="name">대나무숲 스토어</h1>
+  <p id="intro"></p>
+  <nav id="sns" aria-label="채널과 문의"></nav>
+  <div id="info">
+    <p id="ad" hidden></p>
+    <p id="guide" hidden></p>
+    <p id="note" hidden>그림으로 된 상품은 예시입니다</p>
+  </div>
+  <form id="find" role="search" hidden>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+    <input id="q" type="search" placeholder="상품명으로 찾기" aria-label="상품명으로 찾기" autocomplete="off" enterkeyhint="search">
+  </form>
+  <ul id="list" class="drop"></ul>
+  <div id="none" hidden><p id="nonemsg"></p><button id="reset" type="button">전체 상품 보기</button></div>
+</main>
+<aside id="side" class="deal" aria-label="베스트 상품"></aside>
+<div id="toast" role="status" hidden></div>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+const lines = id => $(id).textContent.split(/\r?\n/).map(l => l.replace(/^ +| +$/g, '')).filter(Boolean);
+const url = s => !s ? '' : /^(https?:\/\/|mailto:|tel:)/i.test(s) ? s : /^[a-z][a-z0-9+.-]*:(?!\d)/i.test(s) ? '' : 'https://' + s;
+
+// 상점 정보
+const set = {};
+for (const l of lines('settings')) { const i = l.indexOf(':'); if (i > 0) set[l.slice(0, i).trim()] = l.slice(i + 1).trim(); }
+const m = /^#([0-9a-f]{6})$/i.exec(set['대표색'] || '');
+if (m) {
+  const [r, g, b] = [0, 2, 4].map(i => { const v = parseInt(m[1].substr(i, 2), 16) / 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; });
+  const L = .2126 * r + .7152 * g + .0722 * b, css = document.documentElement.style;
+  css.setProperty('--brand', set['대표색']);
+  if (1.05 / (L + .05) >= 4.5) css.setProperty('--price', set['대표색']);
+  css.setProperty('--on-brand', 1.05 / (L + .05) >= (L + .05) / .056 ? '#ffffff' : '#141414');
+}
+const shop = set['상점 이름'] || '대나무숲 스토어';
+$('name').textContent = document.title = shop;
+$('avatar').style.fontSize = shop.length <= 2 ? '34px' : shop.length <= 4 ? '21px' : '18px';
+$('avatar').innerHTML = set['프로필 사진'] ? `<img src="${esc(set['프로필 사진'])}" alt="">` : `<span>${esc(shop.slice(0, 8))}</span>`;
+$('intro').textContent = set['소개'] || '';
+for (const [key, id] of [['광고 문구', 'ad'], ['안내 문구', 'guide']]) if (set[key]) { $(id).textContent = set[key]; $(id).hidden = false; }
+$('find').hidden = set['검색창'] === '숨기기';
+$('sns').innerHTML = ['유튜브', '인스타그램', '문의'].filter(k => url(set[k]))
+  .map(k => `<a href="${esc(url(set[k]))}" target="_blank" rel="noopener">${k === '문의' ? '문의하기' : k}</a>`).join('');
+
+// 4220, 4,220, 4,220원 모두 '4,220원'으로 표시
+const won = s => /^[\d,]+\s*원?$/.test(s) ? Number(s.replace(/[^\d]/g, '')).toLocaleString('ko-KR') + '원' : s;
+
+// 상품 목록 (엑셀 붙여넣기는 탭, 직접 입력은 | 로 나눔)
+const items = lines('products')
+  .map(l => l.split(l.includes('\t') ? '\t' : '|').map(c => c.trim()))
+  .filter(c => /^\d+$/.test(c[0]) && c[1])
+  .map(([no, name, link, pic, price]) => ({ no: +no, name, link: url(link), pic: pic || '', price: won(price || '') }))
+  .sort((a, b) => b.no - a.no);
+const demoBg = { '무드등': '#2f6690', '프라이팬': '#ff7a59', '가습기': '#8fd3e8', '목베개': '#ffcf4a', '장바구니': '#ffb3c1', '캔들': '#3f7d6e', '우산': '#ffe28a', '양말': '#8ccf9f', '머그컵': '#f08a7c', '텀블러': '#7fb2f0' };
+const isDemo = p => p.pic.startsWith('예시그림-');
+const pic = p => isDemo(p)
+  ? `<div class="pic" style="background:${demoBg[p.pic.slice(5)] || '#ddd'}"><svg viewBox="-10 -10 220 220" aria-hidden="true"><use href="#${esc(p.pic)}" width="200" height="200"/></svg></div>`
+  : `<div class="pic"><i aria-hidden="true">사진<br>준비 중</i>${p.pic ? `<img src="${esc(p.pic)}" alt="" onload="this.parentNode.style.background='#fff';this.previousElementSibling.remove()" onerror="this.remove()">` : ''}</div>`;
+const row = (p, i) => {
+  const inner = `${picked && best.includes(p) ? '<em>BEST</em>' : ''}${pic(p)}<p><span>${esc(p.name)}</span>${p.price ? ` <span class="price"><i>| </i>${esc(p.price)}</span>` : ''}${p.link ? '' : '<small>판매 준비 중</small>'}</p>`;
+  return `<li style="--i:${Math.min(i, 9)}">` + (p.link
+    ? `<a class="row" href="${esc(p.link)}" target="_blank" rel="noopener">${inner}</a>`
+    : `<div class="row off">${inner}</div>`) + '</li>';
+};
+
+// PC 양옆 베스트 상품: 왼쪽, 오른쪽 번갈아 안쪽 위 → 안쪽 아래 → 바깥 위 → 바깥 아래
+const picked = (set['베스트 상품'] || '').match(/\d+/g);
+let best = picked ? [...new Set(picked)].map(n => items.find(p => p.no === +n)).filter(Boolean) : items.filter(p => p.pic && p.price);
+best = best.length === 1 ? [best[0], best[0]] : best.slice(0, 8);
+const big = (p, i) => {
+  const attrs = `class="big p${i >> 1}${i % 2 ? ' r' : ''}" style="--i:${i}"`;
+  const inner = `${pic(p).replace(/<\/div>$/, picked ? '<em>BEST</em></div>' : '</div>')}<div class="txt"><p>${esc(p.name)}</p>${p.price ? `<strong>${esc(p.price)}</strong>` : ''}</div>`;
+  return p.link ? `<a ${attrs} href="${esc(p.link)}" target="_blank" rel="noopener">${inner}</a>` : `<div ${attrs}>${inner}</div>`;
+};
+$('side').innerHTML = best.map(big).join('');
+$('side').classList.add(best.length <= 2 ? 'n2' : best.length <= 4 ? 'n4' : 'n8');
+
+// 가격이 다음 줄로 넘어가면 줄 맨 앞의 | 를 숨김
+const fit = () => {
+  const all = [...document.querySelectorAll('#list .price')];
+  all.forEach(e => e.classList.remove('nl'));
+  const down = all.filter(e => e.getBoundingClientRect().top > [...e.previousElementSibling.getClientRects()].pop().bottom - 6);
+  down.forEach(e => e.classList.add('nl'));
+};
+addEventListener('resize', fit);
+document.fonts?.ready.then(fit);
+
+const draw = () => {
+  const q = $('q').value.trim(), key = q.toLowerCase().replace(/\s+/g, '');
+  const hits = key ? items.filter(p => p.name.toLowerCase().replace(/\s+/g, '').includes(key)) : items;
+  $('list').innerHTML = hits.map(row).join('');
+  $('list').hidden = !hits.length;
+  fit();
+  $('none').hidden = hits.length > 0;
+  $('reset').hidden = !key;
+  $('nonemsg').textContent = key ? `'${q}'에 맞는 상품이 없어요. 다른 이름으로 찾아보세요.` : '곧 상품이 올라올 예정이에요.';
+};
+const search = () => { $('list').classList.remove('drop'); draw(); };
+$('q').addEventListener('input', search);
+$('find').addEventListener('submit', e => { e.preventDefault(); $('q').blur(); });
+$('reset').addEventListener('click', () => { $('q').value = ''; search(); $('q').focus(); });
+
+let timer;
+const toast = msg => { $('toast').textContent = msg; $('toast').hidden = false; clearTimeout(timer); timer = setTimeout(() => $('toast').hidden = true, 2400); };
+$('share').addEventListener('click', async () => {
+  const data = { title: document.title, url: location.href };
+  if (navigator.share) { try { await navigator.share(data); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(location.href); toast('주소를 복사했어요'); }
+  catch { toast('주소창의 주소를 복사해 주세요'); }
+});
+$('note').hidden = !items.some(isDemo);
+draw();
+setTimeout(() => { $('list').classList.remove('drop'); $('side').classList.remove('deal'); }, 1500); // 움직임이 늦어져도 목록은 반드시 보이게
+}
+</script>
+</body>
+</html>
