@@ -417,8 +417,6 @@ const place = () => {
     e.style.setProperty('--pad', (col ? Math.max(4, w - dx + 8) : 32) + 'px');
   });
 };
-place();
-cards.forEach(e => e.classList.remove('in'));
 addEventListener('resize', place);
 
 // 가격이 다음 줄로 넘어가면 줄 맨 앞의 | 를 숨김
@@ -456,6 +454,8 @@ $('share').addEventListener('click', async () => {
 });
 $('note').hidden = !items.some(isDemo);
 draw();
+place(); // 목록을 그려 스크롤바가 생긴 뒤에 재야 개수가 정확함
+cards.forEach(e => e.classList.remove('in'));
 setTimeout(() => { $('list').classList.remove('drop'); $('side').classList.remove('deal'); }, 1500); // 움직임이 늦어져도 목록은 반드시 보이게
 }
 </script>
